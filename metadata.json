@@ -1,0 +1,6 @@
+{
+  "name": "Konkan Coastal Railway",
+  "description": "A photorealistic first-person 3D exploration of a golden-hour Indian Konkan coastal railway level crossing overlooking the Arabian Sea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
