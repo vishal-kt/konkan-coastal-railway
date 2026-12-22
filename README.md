@@ -1,5 +1,21 @@
 # Konkan Coastal Railway — Golden Hour 3D Experience
 
+
+
+An interactive, real-time first-person 3D exploration of a fictional Konkan coastal railway level crossing in western India, looking down a sloping coastal road toward an electrified broad-gauge Indian Railways crossing and the shimmering Arabian Sea at golden hour.
+
+## Preview
+
+<p align="center">
+  <img
+    src="./download.png"
+    alt="Konkan Coastal Railway 3D Experience Preview"
+    width="100%"
+  />
+</p>
+
+## Features
+
 An interactive, real-time first-person 3D exploration of a fictional Konkan coastal railway level crossing in western India, looking down a sloping coastal road toward an electrified broad-gauge Indian Railways crossing and the shimmering Arabian Sea at golden hour.
 
 ## Features
